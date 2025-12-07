@@ -1,0 +1,11 @@
+num=65
+print(chr(num))
+
+num=98
+print(chr(num))
+
+characters='m'
+print(ord(characters))
+
+characters='a'
+print(ord(characters))
